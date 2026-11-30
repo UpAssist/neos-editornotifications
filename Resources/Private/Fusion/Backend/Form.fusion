@@ -8,6 +8,7 @@ prototype(UpAssist.Neos.EditorNotifications:Backend.Form) < prototype(Neos.Fusio
 
     renderer = afx`
         <div class="est-notifications-module"
+            data-locale={props.locale}
             data-translations={Json.stringify({
                 'js.enterUrl': Translation.translate('js.enterUrl', 'Enter a URL', [], 'Main', 'UpAssist.Neos.EditorNotifications', null, props.locale),
                 'js.linkText': Translation.translate('js.linkText', 'link text', [], 'Main', 'UpAssist.Neos.EditorNotifications', null, props.locale),

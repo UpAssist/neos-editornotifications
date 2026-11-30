@@ -11,6 +11,8 @@
 
     function initMarkdownEditor(root) {
         var translations = getTranslations(root);
+        var localeHost = root.closest("[data-locale]");
+        var uiLocale = localeHost && localeHost.getAttribute("data-locale") ? localeHost.getAttribute("data-locale").replace("_", "-") : undefined;
         var editor = root.querySelector("[data-md-editor]");
         var preview = document.getElementById(root.getAttribute("data-preview-target"));
         var previewTitle = document.getElementById(root.getAttribute("data-preview-title-target"));
@@ -253,11 +255,15 @@
 
         // ── Preview sync ─────────────────────────────────────────────
 
+        function formatter(opts) {
+            try { return new Intl.DateTimeFormat(uiLocale, opts); } catch (e) { return new Intl.DateTimeFormat(undefined, opts); }
+        }
+
         function formatDate(value) {
             if (!value) return "";
             var date = new Date(value);
             if (Number.isNaN(date.getTime())) return "";
-            return new Intl.DateTimeFormat("nl-NL", {
+            return formatter({
                 day: "2-digit", month: "short", year: "numeric",
                 hour: "2-digit", minute: "2-digit"
             }).format(date);
