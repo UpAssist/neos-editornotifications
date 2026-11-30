@@ -1,152 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file original="" product-name="UpAssist.Neos.EditorNotifications" source-language="de" datatype="plaintext">
+  <file original="" product-name="UpAssist.Neos.EditorNotifications" source-language="en" target-language="de" datatype="plaintext">
     <body>
       <!-- Module -->
-      <trans-unit id="module.label"><source>Benachrichtigungen für Redakteure</source></trans-unit>
-      <trans-unit id="module.description"><source>Backend-Benachrichtigungen für Redakteure verwalten</source></trans-unit>
+      <trans-unit id="module.label"><source>Editor notifications</source><target>Benachrichtigungen für Redakteure</target></trans-unit>
+      <trans-unit id="module.description"><source>Manage backend notifications for editors</source><target>Backend-Benachrichtigungen für Redakteure verwalten</target></trans-unit>
 
       <!-- Filters -->
-      <trans-unit id="filter.active"><source>Aktiv</source></trans-unit>
-      <trans-unit id="filter.scheduled"><source>Geplant</source></trans-unit>
-      <trans-unit id="filter.draft"><source>Entwürfe</source></trans-unit>
-      <trans-unit id="filter.expired"><source>Abgelaufen</source></trans-unit>
-      <trans-unit id="filter.archived"><source>Archiv</source></trans-unit>
+      <trans-unit id="filter.active"><source>Active</source><target>Aktiv</target></trans-unit>
+      <trans-unit id="filter.scheduled"><source>Scheduled</source><target>Geplant</target></trans-unit>
+      <trans-unit id="filter.draft"><source>Drafts</source><target>Entwürfe</target></trans-unit>
+      <trans-unit id="filter.expired"><source>Expired</source><target>Abgelaufen</target></trans-unit>
+      <trans-unit id="filter.archived"><source>Archive</source><target>Archiv</target></trans-unit>
 
       <!-- Status labels -->
-      <trans-unit id="status.draft"><source>Entwurf</source></trans-unit>
-      <trans-unit id="status.archived"><source>Archiviert</source></trans-unit>
-      <trans-unit id="status.scheduled"><source>Geplant</source></trans-unit>
-      <trans-unit id="status.expired"><source>Abgelaufen</source></trans-unit>
-      <trans-unit id="status.published"><source>Veröffentlicht</source></trans-unit>
+      <trans-unit id="status.draft"><source>Draft</source><target>Entwurf</target></trans-unit>
+      <trans-unit id="status.archived"><source>Archived</source><target>Archiviert</target></trans-unit>
+      <trans-unit id="status.scheduled"><source>Scheduled</source><target>Geplant</target></trans-unit>
+      <trans-unit id="status.expired"><source>Expired</source><target>Abgelaufen</target></trans-unit>
+      <trans-unit id="status.published"><source>Published</source><target>Veröffentlicht</target></trans-unit>
 
       <!-- Status hints -->
-      <trans-unit id="statusHint.draft"><source>Für Redakteure nicht sichtbar</source></trans-unit>
-      <trans-unit id="statusHint.archived"><source>Nicht mehr sichtbar</source></trans-unit>
-      <trans-unit id="statusHint.scheduled"><source>Sichtbar ab {0}</source></trans-unit>
-      <trans-unit id="statusHint.expired"><source>Sichtbarkeit endete am {0}</source></trans-unit>
-      <trans-unit id="statusHint.published"><source>Für Redakteure sichtbar</source></trans-unit>
-      <trans-unit id="statusHint.notPublished"><source>Noch nicht veröffentlicht</source></trans-unit>
+      <trans-unit id="statusHint.draft"><source>Not visible to editors</source><target>Für Redakteure nicht sichtbar</target></trans-unit>
+      <trans-unit id="statusHint.archived"><source>No longer visible</source><target>Nicht mehr sichtbar</target></trans-unit>
+      <trans-unit id="statusHint.scheduled"><source>Visible from {0}</source><target>Sichtbar ab {0}</target></trans-unit>
+      <trans-unit id="statusHint.expired"><source>Visibility ended on {0}</source><target>Sichtbarkeit endete am {0}</target></trans-unit>
+      <trans-unit id="statusHint.published"><source>Visible to editors</source><target>Für Redakteure sichtbar</target></trans-unit>
+      <trans-unit id="statusHint.notPublished"><source>Not yet published</source><target>Noch nicht veröffentlicht</target></trans-unit>
 
       <!-- Flash messages -->
-      <trans-unit id="flash.created"><source>Benachrichtigung gespeichert.</source></trans-unit>
-      <trans-unit id="flash.updated"><source>Benachrichtigung aktualisiert.</source></trans-unit>
-      <trans-unit id="flash.createdAndPublished"><source>Benachrichtigung gespeichert und veröffentlicht.</source></trans-unit>
-      <trans-unit id="flash.published"><source>Benachrichtigung veröffentlicht.</source></trans-unit>
-      <trans-unit id="flash.unpublished"><source>Veröffentlichung zurückgezogen.</source></trans-unit>
-      <trans-unit id="flash.archived"><source>Benachrichtigung archiviert.</source></trans-unit>
-      <trans-unit id="flash.deleted"><source>Benachrichtigung gelöscht.</source></trans-unit>
-      <trans-unit id="flash.cannotDeleteActive"><source>Aktive Benachrichtigungen können nicht gelöscht werden. Archivieren Sie die Benachrichtigung zuerst.</source></trans-unit>
+      <trans-unit id="flash.created"><source>Notification saved.</source><target>Benachrichtigung gespeichert.</target></trans-unit>
+      <trans-unit id="flash.updated"><source>Notification updated.</source><target>Benachrichtigung aktualisiert.</target></trans-unit>
+      <trans-unit id="flash.createdAndPublished"><source>Notification saved and published.</source><target>Benachrichtigung gespeichert und veröffentlicht.</target></trans-unit>
+      <trans-unit id="flash.published"><source>Notification published.</source><target>Benachrichtigung veröffentlicht.</target></trans-unit>
+      <trans-unit id="flash.unpublished"><source>Publication revoked.</source><target>Veröffentlichung zurückgezogen.</target></trans-unit>
+      <trans-unit id="flash.archived"><source>Notification archived.</source><target>Benachrichtigung archiviert.</target></trans-unit>
+      <trans-unit id="flash.deleted"><source>Notification deleted.</source><target>Benachrichtigung gelöscht.</target></trans-unit>
+      <trans-unit id="flash.cannotDeleteActive"><source>Active notifications cannot be deleted. Archive the notification first.</source><target>Aktive Benachrichtigungen können nicht gelöscht werden. Archivieren Sie die Benachrichtigung zuerst.</target></trans-unit>
 
       <!-- Validation -->
-      <trans-unit id="validation.titleRequired"><source>Titel ist erforderlich.</source></trans-unit>
-      <trans-unit id="validation.showUntilBeforeShowFrom"><source>„Anzeigen bis“ muss später sein als „Anzeigen ab“.</source></trans-unit>
+      <trans-unit id="validation.titleRequired"><source>Title is required.</source><target>Titel ist erforderlich.</target></trans-unit>
+      <trans-unit id="validation.showUntilBeforeShowFrom"><source>Show until must be later than show from.</source><target>„Anzeigen bis“ muss später sein als „Anzeigen ab“.</target></trans-unit>
 
       <!-- Index page -->
-      <trans-unit id="index.title"><source>Redakteurs-Benachrichtigungen</source></trans-unit>
-      <trans-unit id="index.newButton"><source>Neue Benachrichtigung</source></trans-unit>
-      <trans-unit id="index.helpAriaLabel"><source>Erklärung zu „Abgelaufen“ und „Archiv“</source></trans-unit>
-      <trans-unit id="index.helpText"><source>„Abgelaufene“ Benachrichtigungen sind automatisch nicht mehr aktiv, weil ihre Sichtbarkeit geendet hat. „Archiv“ ist für Benachrichtigungen, die Sie als Admin manuell schließen.</source></trans-unit>
-      <trans-unit id="index.itemCount"><source>{0} Einträge</source></trans-unit>
-      <trans-unit id="index.empty"><source>Keine Benachrichtigungen für diesen Filter gefunden.</source></trans-unit>
+      <trans-unit id="index.title"><source>Editor notifications</source><target>Redakteurs-Benachrichtigungen</target></trans-unit>
+      <trans-unit id="index.newButton"><source>New notification</source><target>Neue Benachrichtigung</target></trans-unit>
+      <trans-unit id="index.helpAriaLabel"><source>Explanation of expired and archive</source><target>Erklärung zu „Abgelaufen“ und „Archiv“</target></trans-unit>
+      <trans-unit id="index.helpText"><source>"Expired" notifications are automatically no longer active because their visibility has ended. "Archive" is for notifications you manually close as an admin.</source><target>„Abgelaufene“ Benachrichtigungen sind automatisch nicht mehr aktiv, weil ihre Sichtbarkeit geendet hat. „Archiv“ ist für Benachrichtigungen, die Sie als Admin manuell schließen.</target></trans-unit>
+      <trans-unit id="index.itemCount"><source>{0} items</source><target>{0} Einträge</target></trans-unit>
+      <trans-unit id="index.empty"><source>No notifications found for this filter.</source><target>Keine Benachrichtigungen für diesen Filter gefunden.</target></trans-unit>
 
       <!-- Table headers -->
-      <trans-unit id="table.title"><source>Titel</source></trans-unit>
-      <trans-unit id="table.status"><source>Status</source></trans-unit>
-      <trans-unit id="table.publication"><source>Veröffentlichung</source></trans-unit>
-      <trans-unit id="table.visibility"><source>Sichtbarkeit</source></trans-unit>
-      <trans-unit id="table.createdAt"><source>Erstellt am {0}</source></trans-unit>
+      <trans-unit id="table.title"><source>Title</source><target>Titel</target></trans-unit>
+      <trans-unit id="table.status"><source>Status</source><target>Status</target></trans-unit>
+      <trans-unit id="table.publication"><source>Publication</source><target>Veröffentlichung</target></trans-unit>
+      <trans-unit id="table.visibility"><source>Visibility</source><target>Sichtbarkeit</target></trans-unit>
+      <trans-unit id="table.createdAt"><source>Created on {0}</source><target>Erstellt am {0}</target></trans-unit>
 
       <!-- Actions -->
-      <trans-unit id="action.edit"><source>Bearbeiten</source></trans-unit>
-      <trans-unit id="action.archive"><source>Archivieren</source></trans-unit>
-      <trans-unit id="action.delete"><source>Löschen</source></trans-unit>
+      <trans-unit id="action.edit"><source>Edit</source><target>Bearbeiten</target></trans-unit>
+      <trans-unit id="action.archive"><source>Archive</source><target>Archivieren</target></trans-unit>
+      <trans-unit id="action.delete"><source>Delete</source><target>Löschen</target></trans-unit>
 
       <!-- Form page -->
-      <trans-unit id="form.newTitle"><source>Neue Benachrichtigung</source></trans-unit>
-      <trans-unit id="form.backButton"><source>Zurück zur Übersicht</source></trans-unit>
-      <trans-unit id="form.validationHeading"><source>Bitte Formular prüfen</source></trans-unit>
+      <trans-unit id="form.newTitle"><source>New notification</source><target>Neue Benachrichtigung</target></trans-unit>
+      <trans-unit id="form.backButton"><source>Back to overview</source><target>Zurück zur Übersicht</target></trans-unit>
+      <trans-unit id="form.validationHeading"><source>Check the form</source><target>Bitte Formular prüfen</target></trans-unit>
 
       <!-- Form fields -->
-      <trans-unit id="field.title"><source>Titel</source></trans-unit>
-      <trans-unit id="field.titleHelp"><source>Verwenden Sie einen kurzen, prägnanten Titel, damit Redakteure sofort sehen, worum es geht.</source></trans-unit>
-      <trans-unit id="field.titlePlaceholder"><source>Beispiel: Neuer Review-Workflow ist live</source></trans-unit>
-      <trans-unit id="field.content"><source>Nachricht</source></trans-unit>
-      <trans-unit id="field.contentHelp"><source>Schreiben Sie in Markdown. Nutzen Sie **fett**, *kursiv*, - für Listen, [Text](URL) für Links.</source></trans-unit>
-      <trans-unit id="field.contentPlaceholder"><source>Beginnen Sie mit einer kurzen Zusammenfassung. Ergänzen Sie dann optional Aufzählungen, Links oder Screenshots.
+      <trans-unit id="field.title"><source>Title</source><target>Titel</target></trans-unit>
+      <trans-unit id="field.titleHelp"><source>Use a short, scannable title so editors immediately see what the update is about.</source><target>Verwenden Sie einen kurzen, prägnanten Titel, damit Redakteure sofort sehen, worum es geht.</target></trans-unit>
+      <trans-unit id="field.titlePlaceholder"><source>Example: New review workflow is live</source><target>Beispiel: Neuer Review-Workflow ist live</target></trans-unit>
+      <trans-unit id="field.content"><source>Message</source><target>Nachricht</target></trans-unit>
+      <trans-unit id="field.contentHelp"><source>Write in Markdown. Use **bold**, *italic*, - for lists, [text](url) for links.</source><target>Schreiben Sie in Markdown. Nutzen Sie **fett**, *kursiv*, - für Listen, [Text](URL) für Links.</target></trans-unit>
+      <trans-unit id="field.contentPlaceholder"><source>Start with a short summary. Then optionally add bullets, links, or screenshots.
 
-Markdown: **fett**, *kursiv*, - Liste, [Text](URL)</source></trans-unit>
-      <trans-unit id="field.markdownHelp"><source>Markdown: **fett**, *kursiv*, - Liste, 1. Nummerierung, [Text](URL), ![Alt](URL)</source></trans-unit>
-      <trans-unit id="field.showFrom"><source>Anzeigen ab</source></trans-unit>
-      <trans-unit id="field.showFromHelp"><source>Leer lassen, damit die Benachrichtigung sofort nach dem Veröffentlichen sichtbar ist.</source></trans-unit>
-      <trans-unit id="field.showUntil"><source>Anzeigen bis</source></trans-unit>
-      <trans-unit id="field.showUntilHelp"><source>Optional. Nützlich für temporäre Ankündigungen oder Release-Updates.</source></trans-unit>
+Markdown: **bold**, *italic*, - list, [text](url)</source><target>Beginnen Sie mit einer kurzen Zusammenfassung. Ergänzen Sie dann optional Aufzählungen, Links oder Screenshots.
+
+Markdown: **fett**, *kursiv*, - Liste, [Text](URL)</target></trans-unit>
+      <trans-unit id="field.markdownHelp"><source>Markdown: **bold**, *italic*, - list, 1. numbering, [text](url), ![alt](url)</source><target>Markdown: **fett**, *kursiv*, - Liste, 1. Nummerierung, [Text](URL), ![Alt](URL)</target></trans-unit>
+      <trans-unit id="field.showFrom"><source>Show from</source><target>Anzeigen ab</target></trans-unit>
+      <trans-unit id="field.showFromHelp"><source>Leave empty to make the notification visible immediately when you publish.</source><target>Leer lassen, damit die Benachrichtigung sofort nach dem Veröffentlichen sichtbar ist.</target></trans-unit>
+      <trans-unit id="field.showUntil"><source>Show until</source><target>Anzeigen bis</target></trans-unit>
+      <trans-unit id="field.showUntilHelp"><source>Optional. Useful for temporary announcements or release updates.</source><target>Optional. Nützlich für temporäre Ankündigungen oder Release-Updates.</target></trans-unit>
 
       <!-- Toolbar -->
-      <trans-unit id="toolbar.bold"><source>Fett (Strg+B)</source></trans-unit>
-      <trans-unit id="toolbar.boldShort"><source>Fett</source></trans-unit>
-      <trans-unit id="toolbar.italic"><source>Kursiv (Strg+I)</source></trans-unit>
-      <trans-unit id="toolbar.italicShort"><source>Kursiv</source></trans-unit>
-      <trans-unit id="toolbar.unorderedList"><source>Aufzählungsliste</source></trans-unit>
-      <trans-unit id="toolbar.orderedList"><source>Nummerierte Liste</source></trans-unit>
-      <trans-unit id="toolbar.insertLink"><source>Link einfügen</source></trans-unit>
-      <trans-unit id="toolbar.uploadImage"><source>Bild hochladen</source></trans-unit>
+      <trans-unit id="toolbar.bold"><source>Bold (Ctrl+B)</source><target>Fett (Strg+B)</target></trans-unit>
+      <trans-unit id="toolbar.boldShort"><source>Bold</source><target>Fett</target></trans-unit>
+      <trans-unit id="toolbar.italic"><source>Italic (Ctrl+I)</source><target>Kursiv (Strg+I)</target></trans-unit>
+      <trans-unit id="toolbar.italicShort"><source>Italic</source><target>Kursiv</target></trans-unit>
+      <trans-unit id="toolbar.unorderedList"><source>Bullet list</source><target>Aufzählungsliste</target></trans-unit>
+      <trans-unit id="toolbar.orderedList"><source>Numbered list</source><target>Nummerierte Liste</target></trans-unit>
+      <trans-unit id="toolbar.insertLink"><source>Insert link</source><target>Link einfügen</target></trans-unit>
+      <trans-unit id="toolbar.uploadImage"><source>Upload image</source><target>Bild hochladen</target></trans-unit>
 
       <!-- Buttons -->
-      <trans-unit id="button.saveDraft"><source>Als Entwurf speichern</source></trans-unit>
-      <trans-unit id="button.saveAndPublish"><source>Speichern &amp; veröffentlichen</source></trans-unit>
-      <trans-unit id="button.delete"><source>Löschen</source></trans-unit>
-      <trans-unit id="button.updateDraft"><source>Entwurf aktualisieren</source></trans-unit>
-      <trans-unit id="button.publish"><source>Veröffentlichen</source></trans-unit>
-      <trans-unit id="button.unpublish"><source>Veröffentlichung zurückziehen</source></trans-unit>
-      <trans-unit id="button.archive"><source>Archivieren</source></trans-unit>
-      <trans-unit id="button.update"><source>Aktualisieren</source></trans-unit>
+      <trans-unit id="button.saveDraft"><source>Save as draft</source><target>Als Entwurf speichern</target></trans-unit>
+      <trans-unit id="button.saveAndPublish"><source>Save &amp; publish</source><target>Speichern &amp; veröffentlichen</target></trans-unit>
+      <trans-unit id="button.delete"><source>Delete</source><target>Löschen</target></trans-unit>
+      <trans-unit id="button.updateDraft"><source>Update draft</source><target>Entwurf aktualisieren</target></trans-unit>
+      <trans-unit id="button.publish"><source>Publish</source><target>Veröffentlichen</target></trans-unit>
+      <trans-unit id="button.unpublish"><source>Revoke publication</source><target>Veröffentlichung zurückziehen</target></trans-unit>
+      <trans-unit id="button.archive"><source>Archive</source><target>Archivieren</target></trans-unit>
+      <trans-unit id="button.update"><source>Update</source><target>Aktualisieren</target></trans-unit>
 
       <!-- Confirm dialogs -->
-      <trans-unit id="confirm.delete"><source>Dieser Entwurf wird endgültig gelöscht. Sind Sie sicher?</source></trans-unit>
-      <trans-unit id="confirm.unpublish"><source>Die Benachrichtigung wird wieder zum Entwurf und ist für Redakteure nicht mehr sichtbar. Fortfahren?</source></trans-unit>
-      <trans-unit id="confirm.archive"><source>Die Benachrichtigung wird archiviert und ist nicht mehr sichtbar. Fortfahren?</source></trans-unit>
-      <trans-unit id="confirm.default"><source>Sind Sie sicher?</source></trans-unit>
+      <trans-unit id="confirm.delete"><source>This draft will be permanently deleted. Are you sure?</source><target>Dieser Entwurf wird endgültig gelöscht. Sind Sie sicher?</target></trans-unit>
+      <trans-unit id="confirm.unpublish"><source>The notification will become a draft again and will no longer be visible to editors. Continue?</source><target>Die Benachrichtigung wird wieder zum Entwurf und ist für Redakteure nicht mehr sichtbar. Fortfahren?</target></trans-unit>
+      <trans-unit id="confirm.archive"><source>The notification will be archived and will no longer be visible. Continue?</source><target>Die Benachrichtigung wird archiviert und ist nicht mehr sichtbar. Fortfahren?</target></trans-unit>
+      <trans-unit id="confirm.default"><source>Are you sure?</source><target>Sind Sie sicher?</target></trans-unit>
 
       <!-- Preview -->
-      <trans-unit id="preview.title"><source>Vorschau</source></trans-unit>
-      <trans-unit id="preview.description"><source>So wird die Benachrichtigung für Redakteure aussehen.</source></trans-unit>
-      <trans-unit id="preview.defaultMeta"><source>Noch nicht geplant</source></trans-unit>
-      <trans-unit id="preview.defaultTitle"><source>Noch kein Titel eingegeben</source></trans-unit>
-      <trans-unit id="preview.heading"><source>Hier erscheint Ihre Nachricht</source></trans-unit>
-      <trans-unit id="preview.text"><source>Schreiben Sie Markdown in das Textfeld links.</source></trans-unit>
-      <trans-unit id="preview.visibleFromTo"><source>Sichtbar von {0} bis {1}</source></trans-unit>
-      <trans-unit id="preview.visibleFrom"><source>Sichtbar ab {0}</source></trans-unit>
-      <trans-unit id="preview.visibleUntil"><source>Sichtbar bis {0}</source></trans-unit>
+      <trans-unit id="preview.title"><source>Preview</source><target>Vorschau</target></trans-unit>
+      <trans-unit id="preview.description"><source>This is how the notification will look for editors.</source><target>So wird die Benachrichtigung für Redakteure aussehen.</target></trans-unit>
+      <trans-unit id="preview.defaultMeta"><source>Not yet scheduled</source><target>Noch nicht geplant</target></trans-unit>
+      <trans-unit id="preview.defaultTitle"><source>No title entered yet</source><target>Noch kein Titel eingegeben</target></trans-unit>
+      <trans-unit id="preview.heading"><source>Your message appears here</source><target>Hier erscheint Ihre Nachricht</target></trans-unit>
+      <trans-unit id="preview.text"><source>Write markdown in the text field on the left.</source><target>Schreiben Sie Markdown in das Textfeld links.</target></trans-unit>
+      <trans-unit id="preview.visibleFromTo"><source>Visible from {0} until {1}</source><target>Sichtbar von {0} bis {1}</target></trans-unit>
+      <trans-unit id="preview.visibleFrom"><source>Visible from {0}</source><target>Sichtbar ab {0}</target></trans-unit>
+      <trans-unit id="preview.visibleUntil"><source>Visible until {0}</source><target>Sichtbar bis {0}</target></trans-unit>
 
       <!-- Module.js -->
-      <trans-unit id="js.enterUrl"><source>Geben Sie eine URL ein</source></trans-unit>
-      <trans-unit id="js.linkText"><source>Linktext</source></trans-unit>
-      <trans-unit id="js.uploadFailed"><source>Upload fehlgeschlagen: {0}</source></trans-unit>
-      <trans-unit id="js.unknownError"><source>unbekannter Fehler</source></trans-unit>
-      <trans-unit id="js.uploadNetworkError"><source>Upload fehlgeschlagen: Netzwerkfehler</source></trans-unit>
+      <trans-unit id="js.enterUrl"><source>Enter a URL</source><target>Geben Sie eine URL ein</target></trans-unit>
+      <trans-unit id="js.linkText"><source>link text</source><target>Linktext</target></trans-unit>
+      <trans-unit id="js.uploadFailed"><source>Upload failed: {0}</source><target>Upload fehlgeschlagen: {0}</target></trans-unit>
+      <trans-unit id="js.unknownError"><source>unknown error</source><target>unbekannter Fehler</target></trans-unit>
+      <trans-unit id="js.uploadNetworkError"><source>Upload failed: network error</source><target>Upload fehlgeschlagen: Netzwerkfehler</target></trans-unit>
 
       <!-- Plugin.js -->
-      <trans-unit id="plugin.notifications"><source>Benachrichtigungen</source></trans-unit>
-      <trans-unit id="plugin.close"><source>Schließen</source></trans-unit>
-      <trans-unit id="plugin.unreadCount"><source>{0} ungelesen</source></trans-unit>
-      <trans-unit id="plugin.empty"><source>Zurzeit gibt es keine Benachrichtigungen.</source></trans-unit>
-      <trans-unit id="plugin.dismiss"><source>Ausblenden</source></trans-unit>
-      <trans-unit id="plugin.markUnread"><source>Als ungelesen markieren</source></trans-unit>
-      <trans-unit id="plugin.showHidden"><source>Ausgeblendete Benachrichtigungen anzeigen</source></trans-unit>
-      <trans-unit id="plugin.hideHidden"><source>Ausgeblendete Benachrichtigungen verbergen</source></trans-unit>
-      <trans-unit id="plugin.newNotification"><source>{0} neue Benachrichtigung</source></trans-unit>
-      <trans-unit id="plugin.newNotifications"><source>{0} neue Benachrichtigungen</source></trans-unit>
-      <trans-unit id="plugin.clickToView"><source>Zum Ansehen klicken</source></trans-unit>
-      <trans-unit id="plugin.unhide"><source>Wieder einblenden</source></trans-unit>
-      <trans-unit id="plugin.delete"><source>Löschen</source></trans-unit>
-      <trans-unit id="plugin.confirmDelete"><source>Diese Benachrichtigung endgültig löschen?</source></trans-unit>
-      <trans-unit id="plugin.markRead"><source>Als gelesen markieren</source></trans-unit>
-      <trans-unit id="plugin.markAllRead"><source>Alle als gelesen markieren</source></trans-unit>
+      <trans-unit id="plugin.notifications"><source>Notifications</source><target>Benachrichtigungen</target></trans-unit>
+      <trans-unit id="plugin.close"><source>Close</source><target>Schließen</target></trans-unit>
+      <trans-unit id="plugin.unreadCount"><source>{0} unread</source><target>{0} ungelesen</target></trans-unit>
+      <trans-unit id="plugin.empty"><source>There are currently no notifications.</source><target>Zurzeit gibt es keine Benachrichtigungen.</target></trans-unit>
+      <trans-unit id="plugin.dismiss"><source>Hide</source><target>Ausblenden</target></trans-unit>
+      <trans-unit id="plugin.markUnread"><source>Mark as unread</source><target>Als ungelesen markieren</target></trans-unit>
+      <trans-unit id="plugin.showHidden"><source>Show hidden notifications</source><target>Ausgeblendete Benachrichtigungen anzeigen</target></trans-unit>
+      <trans-unit id="plugin.hideHidden"><source>Hide hidden notifications</source><target>Ausgeblendete Benachrichtigungen verbergen</target></trans-unit>
+      <trans-unit id="plugin.newNotification"><source>{0} new notification</source><target>{0} neue Benachrichtigung</target></trans-unit>
+      <trans-unit id="plugin.newNotifications"><source>{0} new notifications</source><target>{0} neue Benachrichtigungen</target></trans-unit>
+      <trans-unit id="plugin.clickToView"><source>Click to view</source><target>Zum Ansehen klicken</target></trans-unit>
+      <trans-unit id="plugin.unhide"><source>Unhide</source><target>Wieder einblenden</target></trans-unit>
+      <trans-unit id="plugin.delete"><source>Delete</source><target>Löschen</target></trans-unit>
+      <trans-unit id="plugin.confirmDelete"><source>Permanently delete this notification?</source><target>Diese Benachrichtigung endgültig löschen?</target></trans-unit>
+      <trans-unit id="plugin.markRead"><source>Mark as read</source><target>Als gelesen markieren</target></trans-unit>
+      <trans-unit id="plugin.markAllRead"><source>Mark all read</source><target>Alle als gelesen markieren</target></trans-unit>
 
       <!-- Show window -->
-      <trans-unit id="showWindow.immediate"><source>sofort</source></trans-unit>
-      <trans-unit id="showWindow.unlimited"><source>unbegrenzt</source></trans-unit>
+      <trans-unit id="showWindow.immediate"><source>immediate</source><target>sofort</target></trans-unit>
+      <trans-unit id="showWindow.unlimited"><source>unlimited</source><target>unbegrenzt</target></trans-unit>
     </body>
   </file>
 </xliff>
