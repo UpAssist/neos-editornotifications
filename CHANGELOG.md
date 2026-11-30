@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.0] - 2026-11-30
+
+### Features
+
+- German translation (thanks to @jonnitto, #5)
+
+### Bug Fixes
+
+- Show the date in the form preview of the backend module in the user's interface language instead of always `nl-NL`
+
 ## [1.0.4] - 2026-11-23
 
 ### Bug Fixes
