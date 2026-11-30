@@ -2,6 +2,18 @@
 
 Admin-managed backend notifications for Neos CMS editors.
 
+![The notification panel in the Neos content module](Documentation/Images/content-panel.jpg)
+
+*Editors see new notifications behind the bell in the top bar, in a slide-out panel.*
+
+![The list of notifications in the backend module](Documentation/Images/module-list.jpg)
+
+*Admins manage notifications in the backend module, filtered by status.*
+
+![Editing a notification with the Markdown editor and live preview](Documentation/Images/module-form.jpg)
+
+*The Markdown editor with live preview and an optional show-from / show-until window.*
+
 ## Features
 
 - **Admin module** at `/neos/management/notifications` for creating and managing notifications
